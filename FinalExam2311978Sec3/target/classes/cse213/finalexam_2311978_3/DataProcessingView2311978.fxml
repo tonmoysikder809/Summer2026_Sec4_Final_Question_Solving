@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="444.0" prefWidth="635.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cse213.finalexam_2311978_3.DataProcessingViewController2311978">
+   <children>
+      <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="25.0" prefWidth="635.0" style="-fx-background-color: yellow;" text="Data Processing View to Load IUBSmartCard Info from IUBSmartCard .bin File">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="DummyLabelNOTtoUse" layoutX="77.0" layoutY="50.0" prefHeight="17.0" prefWidth="168.0" style="-fx-background-color: #DDDDDD;" text="Select User Type to Filter:" />
+      <ComboBox fx:id="filteredUserTypeComboBox" layoutX="304.0" layoutY="46.0" prefHeight="25.0" prefWidth="217.0" />
+      <Label layoutX="77.0" layoutY="124.0" prefHeight="50.0" prefWidth="487.0" text="NOTE: Filter IUBSmartCard objects from file for the selected User Type + Blood Group;  and load the TableView with matched IUBSmartCard objects  only" wrapText="true">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font></Label>
+      <Button layoutX="55.0" layoutY="174.0" mnemonicParsing="false" onAction="#loadTableButtonOnAction" prefHeight="58.0" prefWidth="519.0" text="Load Table with MATCHED IUBSmartCard objectd for selected User Type &amp; Blood Group" textAlignment="CENTER" wrapText="true" />
+      <TableView fx:id="tableView" layoutX="18.0" layoutY="248.0" prefHeight="171.0" prefWidth="598.0">
+        <columns>
+          <TableColumn fx:id="userIdTableCol" prefWidth="42.0" text="UserID" />
+          <TableColumn fx:id="nameTableCol" prefWidth="117.0" text="Name" />
+            <TableColumn fx:id="userTypeTableCol" prefWidth="77.0" text="User Type" />
+            <TableColumn fx:id="bloodGroupTableCol" prefWidth="81.0" text="Blood Group" />
+            <TableColumn fx:id="dateOfBirthTableCol" prefWidth="94.0" text="DateOfBirth" />
+            <TableColumn fx:id="dateOfExpiryTableCol" prefWidth="97.0" text="Date of Expiry" />
+            <TableColumn fx:id="isEmployeeTableCol" prefWidth="89.0" text="Is Employee?" />
+        </columns>
+      </TableView>
+      <Label layoutX="77.0" layoutY="86.0" prefHeight="17.0" prefWidth="168.0" style="-fx-background-color: #DDDDDD;" text="Select Blood Group to Filter:" />
+      <ComboBox fx:id="filteredBloodGroupComboBox" layoutX="304.0" layoutY="82.0" prefHeight="25.0" prefWidth="217.0" />
+   </children>
+</AnchorPane>
